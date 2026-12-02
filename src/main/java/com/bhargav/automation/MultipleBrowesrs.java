@@ -9,10 +9,13 @@ public class MultipleBrowesrs {
 
         WebDriver driver = new EdgeDriver();
 
+        driver.manage().window().maximize();
+
         driver.get("https://www.google.com");
 
         System.out.println("Title: " + driver.getTitle());
-//
-//        driver.quit();
+        System.out.println("URL: " + driver.getCurrentUrl());
+
+        driver.quit();
     }
 }
