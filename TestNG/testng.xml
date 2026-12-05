@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suitetest">
+
+    <test thread-count="5" name="TestMet" enabled="true">
+
+        <parameter name="username" value="23P31A1220"/>
+        <parameter name="password" value="Bhavya@2005"/>
+
+        <classes>
+            <class name="com.bhargav.FirstTest">
+                <methods>
+                    <include name="TestMethod"/>
+                    <exclude name="afterMethod" />
+                    <exclude name="beforeMethod"/>
+                </methods>
+            </class>
+        </classes>
+
+    </test>
+
+</suite>
