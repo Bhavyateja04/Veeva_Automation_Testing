@@ -1,78 +1,59 @@
-\# Veeva Automation Testing
+# Veeva Automation Testing
 
+This repository contains my Java-based automation testing practice and learning projects as part of my journey into Software Test Automation.
 
+## 📂 Projects
 
-This repository contains my Java-based automation testing practice and learning projects.
+### 1. Selenium WebDriver
 
+- Selenium WebDriver fundamentals
+- Locators and WebElements
+- Browser handling and navigation
+- Mouse and keyboard actions
+- Synchronization and waits
+- Verification and validation
 
+### 2. TestNG
 
-\## Projects
+- TestNG annotations
+- Test grouping
+- Parameterization
+- Assertions
+- Soft assertions
+- Test execution using `testng.xml`
 
+## 🛠️ Technologies Used
 
+- **Programming Language:** Java
+- **Automation Tool:** Selenium WebDriver
+- **Testing Framework:** TestNG
+- **Build Tool:** Maven
+- **IDE:** IntelliJ IDEA
+- **Version Control:** Git and GitHub
 
-\### 1. Selenium
-
-\- Selenium WebDriver
-
-\- Locators and WebElements
-
-\- Browser handling and navigation
-
-\- Mouse and keyboard actions
-
-\- Synchronization and waits
-
-\- Verification and validation
-
-
-
-\### 2. TestNG
-
-\- TestNG annotations
-
-\- Test grouping
-
-\- Parameterization
-
-\- Assertions
-
-\- Soft assertions
-
-\- Test execution using testng.xml
-
-
-
-\## Technologies Used
-
-\- Java
-
-\- Selenium WebDriver
-
-\- TestNG
-
-\- Maven
-
-\- IntelliJ IDEA
-
-\- Git and GitHub
-
-
-
-\## Repository Structure
-
-
+## 📁 Repository Structure
 
 ```text
-
 VeevaAutomation/
-
+│
 ├── Selenium/
-
-└── TestNG/
-
+│   └── Selenium automation practice programs
+│
+├── TestNG/
+│   └── TestNG practice programs and test suites
+│
+└── README.md
 ```
 
+## 🎯 Learning Objectives
 
+- Understand automation testing concepts.
+- Develop hands-on experience with Selenium WebDriver.
+- Learn and implement TestNG testing frameworks.
+- Write and execute automated test scripts using Java.
+- Practice organizing and maintaining automation projects using Maven.
+- Build a strong foundation in Java-based test automation.
 
-This repository is maintained as part of my automation testing learning journey.
+---
 
+**Status:** Currently Learning & Practicing 🚀
