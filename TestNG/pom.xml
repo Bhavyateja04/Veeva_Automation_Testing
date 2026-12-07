@@ -17,7 +17,11 @@
             <version>7.11.0</version>
             <scope>test</scope>
         </dependency>
-
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>5.4.1</version>
+        </dependency>
         <!-- Selenium Java -->
         <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
@@ -30,6 +34,7 @@
             <version>6.4.0</version>
             <scope>test</scope>
         </dependency>
+
 
     </dependencies>
 

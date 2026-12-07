@@ -7,13 +7,14 @@ public class Grouping1 {
         public void Method1(){
             System.out.println("Method1");
     }
-    @Test(groups = {"sanity"})
+    @Test(groups = {"sanity","regression"})
     public void Method2()
     {
         System.out.println("Method2");
     }
     @Test(groups ={"smoke"})
     public void Method3(){
-
+        System.out.println("Method3");
     }
+
 }
