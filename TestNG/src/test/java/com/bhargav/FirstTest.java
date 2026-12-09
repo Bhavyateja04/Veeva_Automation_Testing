@@ -1,58 +1,29 @@
+
 package com.bhargav;
 
+import org.testng.Assert;
 import org.testng.annotations.Test;
-import org.testng.annotations.BeforeMethod;
-import org.testng.annotations.AfterMethod;
-import org.testng.annotations.BeforeClass;
-import org.testng.annotations.AfterClass;
-import org.testng.annotations.BeforeTest;
-import org.testng.annotations.AfterTest;
-import org.testng.annotations.BeforeSuite;
-import org.testng.annotations.AfterSuite;
 
 public class FirstTest {
-    @Test
-    public void TestMethod() {
-        System.out.println("TestMethod");
-    }
-    @BeforeMethod
-    public void beforeMethod() {
-        System.out.println("beforeMethod");
+
+    @Test(priority = 1)
+    public void loginTest() {
+        System.out.println("Login successful");
     }
 
-    @AfterMethod
-    public void afterMethod() {
-        System.out.println("afterMethod");
+    @Test(dependsOnMethods = {"loginTest"})
+    public void searchProductTest() {
+        System.out.println("Product searched");
     }
 
-    @BeforeClass
-    public void beforeClass() {
-        System.out.println("beforeClass");
+    @Test(dependsOnMethods = {"searchProductTest"})
+    public void addToCartTest() {
+        System.out.println("Product added to cart");
+
     }
 
-    @AfterClass
-    public void afterClass() {
-        System.out.println("afterClass");
+    @Test(dependsOnMethods = {"addToCartTest"})
+    public void paymentTest() {
+        System.out.println("Payment successful");
     }
-
-    @BeforeTest
-    public void beforeTest() {
-        System.out.println("beforeTest");
-    }
-
-    @AfterTest
-    public void afterTest() {
-        System.out.println("afterTest");
-    }
-
-    @BeforeSuite
-    public void beforeSuite() {
-        System.out.println("beforeSuite");
-    }
-
-    @AfterSuite
-    public void afterSuite() {
-        System.out.println("afterSuite");
-    }
-
 }

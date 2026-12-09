@@ -3,27 +3,38 @@
 
 <suite name="Automation Suite">
 
-    <test name="Daily Build">
+<!--    <test name="Daily Build">-->
 
-        <groups>
-            <define name="daily">
-                <include name="smoke"/>
-            </define>
+<!--        <groups>-->
+<!--            <define name="daily">-->
+<!--                <include name="smoke"/>-->
+<!--            </define>-->
 
-            <define name="weekly">
-                <include name="regression"/>
-            </define>
+<!--            <define name="weekly">-->
+<!--                <include name="regression"/>-->
+<!--            </define>-->
 
-            <run>
-                <include name="weekly"/>
-            </run>
-        </groups>
+<!--            <run>-->
+<!--                <include name="weekly"/>-->
+<!--            </run>-->
+<!--        </groups>-->
 
-        <classes>
-            <class name="com.bhargav.Grouping1"/>
-            <class name="com.bhargav.Grouping2"/>
-        </classes>
+<!--        <classes>-->
+<!--            <class name="com.bhargav.Grouping1"/>-->
+<!--            <class name="com.bhargav.Grouping2"/>-->
+<!--        </classes>-->
 
-    </test>
 
-</suite>
+        <listeners>
+            <listener class-name=
+                              "com.bhargav.listeners.Listener"/>
+        </listeners>
+
+        <test name="MyTest">
+            <classes>
+                <class name="com.bhargav.FirstTest"/>
+            </classes>
+        </test>
+
+    </suite>
+
