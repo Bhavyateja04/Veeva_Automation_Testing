@@ -2,9 +2,20 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Automation Test">
 <test name="My automation test">
-
+   <groups>
+       <define name="my group">
+           <include name="regression"/>
+       </define>
+       <run>
+           <include name="my group"/>
+           <include name="sanity"/>
+           <include name="smoke"/>
+       </run>
+   </groups>
     <classes>
-        <class name="com.bhargav.timeout"/>
+        <class name="com.bhargav.Grouping1"/>
+        <class name="com.bhargav.Grouping2"/>
+        
     </classes>
 </test>
 </suite>

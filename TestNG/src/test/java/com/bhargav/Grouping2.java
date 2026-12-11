@@ -13,4 +13,8 @@ public class Grouping2 {
     public void refundTest() {
         System.out.println("Refund Test");
     }
+    @Test(groups = {"smoke"})
+    public void payreceiptTest() {
+        System.out.println("Pay Receipt Test");
+    }
 }

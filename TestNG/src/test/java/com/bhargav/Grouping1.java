@@ -16,5 +16,8 @@ public class Grouping1 {
     public void Method3(){
         System.out.println("Method3");
     }
-
+    @Test(groups = {"smoke"})
+    public void Method4(){
+        System.out.println("Method4");
+    }
 }
