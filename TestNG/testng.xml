@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Automation Test">
+    <listeners>
+        <listener class-name="com.bhargav.listeners.Listener"></listener>
+    </listeners>
 <test name="My automation test">
+
     <parameter name="username" value="standard_user"></parameter>
     <parameter name="password" value="secret_sauce"></parameter>
 <!--   <groups>-->
@@ -15,7 +19,7 @@
 <!--       </run>-->
 <!--   </groups>-->
     <classes>
-        <class name="com.bhargav.ParametersTest"/>
+        <class name="com.bhargav.listeners.MyListeners"/>
         
     </classes>
 </test>
