@@ -41,7 +41,7 @@ VeevaAutomation/
 │
 ├── TestNG/
 │   └── TestNG practice programs and test suites
-│
+|---TestNGPOM
 └── README.md
 ```
 
