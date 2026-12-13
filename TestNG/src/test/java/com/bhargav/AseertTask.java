@@ -6,19 +6,33 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
+import org.testng.asserts.SoftAssert;
 
 public class AseertTask {
+    SoftAssert soft=new SoftAssert();
     @Test
-    public void mani() throws InterruptedException{
-        WebDriverManager.chromedriver().setup();
-        WebDriver driver=new ChromeDriver();
-        driver.manage().window().maximize();
-        driver.get("https://www.google.com/");
-        String actualTitle=driver.getTitle();
-        String expectedTitle="Google";
-        Assert.assertEquals(expectedTitle, actualTitle,"Title is mismatched");
+    public void title(){
+        System.out.println("Starting the test");
+    }@Test
+    public void check(){
+        soft.assertEquals(1,2);
+        System.out.println("Test is completed");
 
-        Thread.sleep(5000);
-        driver.quit();
     }
+    @Test
+    public void Test2(){
+        System.out.println("Middle Test");
+    }
+    @Test
+    public void check1(){
+        System.out.println("Check1");
+        soft.assertTrue(true);
+
+    }
+    @Test
+    public void EndTest(){
+        System.out.println("Test Ended");
+        soft.assertAll();
+    }
+
 }

@@ -1,5 +1,6 @@
 package com.bhargav.listeners;
 
+import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
 import org.testng.annotations.Test;
@@ -23,5 +24,14 @@ public class Listener implements ITestListener {
     @Override
     public void onTestSkipped(ITestResult result){
         System.out.println("Test skipped: "+result.getName());
+    }
+    @Override
+    public void onStart(ITestContext context) {
+        System.out.println("Test Execution Started");
+    }
+
+    @Override
+    public void onFinish(ITestContext context) {
+        System.out.println("Test Execution Finished");
     }
 }

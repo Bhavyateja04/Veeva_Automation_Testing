@@ -19,7 +19,7 @@
 <!--       </run>-->
 <!--   </groups>-->
     <classes>
-        <class name="com.bhargav.listeners.MyListeners"/>
+        <class name="com.bhargav.AseertTask"/>
         
     </classes>
 </test>
