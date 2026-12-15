@@ -2,7 +2,7 @@
 
 This repository contains my Java-based automation testing practice and learning projects as part of my journey into Software Test Automation.
 
-## 📂 Projects
+## 📂 Projects in this folder
 
 ### 1. Selenium WebDriver
 
